@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/statusTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: Desconectado"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnConnect"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Buscar e Conectar (T800 / eWatch)" />
+
+    <Button
+        android:id="@+id/btnHeartRate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Medir Batimentos Cardíacos (BPM)"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnSpo2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Medir Oxigenação (SpO2)"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnBloodPressure"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Medir Pressão Arterial"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/resultTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resultado: --"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="28dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/rawLogTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Último pacote recebido: nenhum"
+        android:textSize="12sp"
+        android:fontFamily="monospace"
+        android:layout_marginTop="24dp"/>
+</LinearLayout>
